@@ -221,3 +221,9 @@ tests/           test suite and committed fixtures
 - [`docs/operations/m6-greenhouse-form-findings.md`](docs/operations/m6-greenhouse-form-findings.md)
 - [`docs/operations/windows-pilot.md`](docs/operations/windows-pilot.md)
 - [`docs/architecture/assumptions.md`](docs/architecture/assumptions.md)
+
+## Builder handoff
+
+[STATE.md](STATE.md) · [MISSION.md](MISSION.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md) · [MEMORY.md](MEMORY.md)
+
+[SABRA_JOB_ENGINE_V1_BUILD.md](SABRA_JOB_ENGINE_V1_BUILD.md) · [CHECKPOINT.md](CHECKPOINT.md) · [BRAND.md](BRAND.md)
