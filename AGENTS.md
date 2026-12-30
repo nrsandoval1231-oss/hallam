@@ -1,5 +1,7 @@
 # ARTEMIS
 
+When stuck, uncertain, or recovering from context loss, reread the canonical PRD (or the governing mission or specification if no PRD exists), confirm the intended outcome and acceptance criteria, then continue within the approved scope.
+
 ## What this is
 
 ARTEMIS prepares job application packages from verified candidate information. It helps a person review and submit applications, without unattended submission. Internal `sabra` package names, database identifiers and CLI commands remain for compatibility.
